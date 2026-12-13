@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StreaMix</string>
+    <!-- Адрес вашего сайта. Если подключите свой домен, поменяйте здесь. -->
+    <string name="site_url">https://peculiar-streamix-live-flow.base44.app</string>
+</resources>
